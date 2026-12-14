@@ -1,0 +1,24 @@
+============================
+
+栖迟软件站 绿色、健康
+
+============================
+
+注意事项：
+1、该项目为AI制作，原创栖迟，游戏为arg恐怖游戏，如游玩途中出现不适请立即退出游戏并就医
+2、游戏含有恐怖元素，且目前还在完善，谢谢您的支持
+3、开发者邮箱：qichi_firstlc@163.com
+
+游玩提示：
+如果您卡在了登录界面请重新进入“栖信”打开小雨的个人信息查找相关信息；
+另外，游戏含有较多的jumpscare请谨慎游戏！
+
+
+Notes:
+1. This project is AI-generated and originally created by Qichi. It is an ARG horror game. If you feel unwell while playing, please exit the game immediately and seek medical attention.
+2. The game contains horror elements and is still being refined. Thank you for your support.
+3. Developer's email: qichi_firstlc@163.com
+
+Gameplay Tips:
+If you get stuck on the login screen, re-enter "Qi Xin" and open Xiaoyu's profile to find relevant information.
+Besides, the game features a large number of jumpscares, so play with caution!
